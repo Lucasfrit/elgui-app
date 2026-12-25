@@ -31,7 +31,18 @@ SOFTWARE.
 https://github.com/indutny/fft.js
 Copyright Fedor Indutny, 2017. MIT, see the text below.
 
-== MIT License (chords-db and fft.js) ==
+== Splitting songs into instruments: ONNX Runtime Web ==
+https://github.com/microsoft/onnxruntime
+Copyright (c) Microsoft Corporation. MIT, see the text below.
+
+== Splitting songs into instruments: the HTDemucs 6-source model ==
+https://github.com/adefossez/demucs (code: MIT, Copyright (c) Meta Platforms, Inc. and affiliates)
+https://huggingface.co/PepeR0nni/earbox-htdemucs-6s-onnx (the converted model)
+The model is not part of this site. Your browser downloads it from Hugging Face
+if you choose to split a song. Its author writes that a non-commercial license
+(CC BY-NC) likely applies to it, so use it for your own practice only.
+
+== MIT License (chords-db, fft.js and ONNX Runtime) ==
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal

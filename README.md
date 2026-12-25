@@ -12,7 +12,7 @@
 
 On an iPhone: open the app in Safari, tap Share, then **Add to Home Screen**. After the first visit it also works offline.
 
-Your guitar's sound and your audio files stay on your device. If you paste a link, the app asks Spotify or YouTube for the song's name.
+Your guitar's sound and your audio files stay on your device. If you paste a link, the app asks Spotify or YouTube for the song's name. If you split a song into instruments, the browser first downloads an open model (115 MB) from Hugging Face. The song itself is never uploaded.
 
 This is an early version. Recognition has only been measured on simulated guitars, so tell me what goes wrong: [open an issue](https://github.com/Lucasfrit/elgui-app/issues).
 
