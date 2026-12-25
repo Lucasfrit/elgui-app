@@ -31,6 +31,15 @@ SOFTWARE.
 https://github.com/indutny/fft.js
 Copyright Fedor Indutny, 2017. MIT, see the text below.
 
+== The hand: WebXR Input Profiles, "generic-hand" ==
+https://github.com/immersive-web/webxr-input-profiles
+Copyright (c) 2019 Amazon. MIT, see the text below.
+elgui poses the model, rounds it off and gives it its own colors.
+
+== Drawing the hand: three.js ==
+https://github.com/mrdoob/three.js
+Copyright (c) 2010-2026 three.js authors. MIT, see the text below.
+
 == Splitting songs into instruments: ONNX Runtime Web ==
 https://github.com/microsoft/onnxruntime
 Copyright (c) Microsoft Corporation. MIT, see the text below.
