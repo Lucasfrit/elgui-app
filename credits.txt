@@ -4,6 +4,16 @@ elgui builds on the work of others. Thank you.
 https://github.com/tombatossals/chords-db
 Copyright (c) 2016 David Rubert. MIT, see the text below.
 
+== Finding chords: ChoCo, the Chord Corpus ==
+https://github.com/smashub/choco
+By Jacopo de Berardinis, Albert Meroño-Peñuela, Andrea Poltronieri and Valentina Presutti.
+Creative Commons Attribution 4.0 (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/
+elgui includes ChoCo's list of titles and artists. Your browser fetches a chart from
+ChoCo when you look for a song's chords. elgui shortens the charts, rewrites the chord
+names and restores minor signs that are missing in the files.
+The charts come from McGill Billboard, Rock Corpus, Isophonics, USPop 2002,
+Robbie Williams Chord Annotations and users of iReal Pro.
+
 == Pitch detection: pitchy ==
 https://github.com/ianprime0509/pitchy
 
