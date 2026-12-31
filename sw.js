@@ -1,6 +1,6 @@
 // Gemmer hele appen ved første besøg. En ny udgave får sit eget lager og tager over, når appen åbnes igen.
-const CACHE = "elgui-" + "4ec18215aaae";
-const FILES = ["assets/archivo-latin-ext-standard-normal-7khWdh9v.woff2","assets/archivo-latin-standard-normal-DY7AcnAa.woff2","assets/archivo-vietnamese-standard-normal-rJmnGBSt.woff2","assets/chord-finder.worker-Bjnn4Eh9.js","assets/index-C8HQwSwn.css","assets/index-oAhHmdeg.js","assets/stage-BjhK-G92.js","assets/stems.worker-eDwkH2c7.js","capture-worklet.js","credits.txt","hand.glb","icon-180.png","icon-192.png","icon-512.png","icon.svg","./","manifest.webmanifest"];
+const CACHE = "elgui-" + "163344e4b25c";
+const FILES = ["assets/archivo-latin-ext-standard-normal-7khWdh9v.woff2","assets/archivo-latin-standard-normal-DY7AcnAa.woff2","assets/archivo-vietnamese-standard-normal-rJmnGBSt.woff2","assets/chord-finder.worker-eEZ6w4_6.js","assets/chord-fit.worker-vHj5hOR5.js","assets/index-BEcXUjVl.js","assets/index-DSzGuN-c.css","assets/stage-CLbzIi-E.js","assets/stems.worker-eDwkH2c7.js","capture-worklet.js","credits.txt","hand.glb","icon-180.png","icon-192.png","icon-512.png","icon.svg","./","manifest.webmanifest"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(FILES.map((f) => new Request(f, { cache: "reload" })))).then(() => self.skipWaiting()));
