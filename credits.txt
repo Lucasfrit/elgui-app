@@ -14,6 +14,12 @@ names and restores minor signs that are missing in the files.
 The charts come from McGill Billboard, Rock Corpus, Isophonics, USPop 2002,
 Robbie Williams Chord Annotations and users of iReal Pro.
 
+== Talking to Spark amps ==
+elgui's own code, written from what these projects found out about the amp's messages:
+https://github.com/paulhamsh/Spark by Paul Hamshere (Apache-2.0)
+https://github.com/stangreg/Ignitron by stangreg (BSD-3-Clause)
+Not affiliated with Positive Grid.
+
 == Pitch detection: pitchy ==
 https://github.com/ianprime0509/pitchy
 
