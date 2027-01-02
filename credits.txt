@@ -18,6 +18,7 @@ Robbie Williams Chord Annotations and users of iReal Pro.
 elgui's own code, written from what these projects found out about the amp's messages:
 https://github.com/paulhamsh/Spark by Paul Hamshere (Apache-2.0)
 https://github.com/stangreg/Ignitron by stangreg (BSD-3-Clause)
+https://github.com/lucanenni/spark-go-utils by lucanenni (MIT)
 Not affiliated with Positive Grid.
 
 == Pitch detection: pitchy ==

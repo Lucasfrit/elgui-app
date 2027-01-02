@@ -1,6 +1,6 @@
 // Gemmer hele appen ved første besøg. En ny udgave får sit eget lager og tager over, når appen åbnes igen.
-const CACHE = "elgui-" + "4bf9000f9805";
-const FILES = ["assets/archivo-latin-ext-standard-normal-7khWdh9v.woff2","assets/archivo-latin-standard-normal-DY7AcnAa.woff2","assets/archivo-vietnamese-standard-normal-rJmnGBSt.woff2","assets/chord-finder.worker-eEZ6w4_6.js","assets/chord-fit.worker-BhRMVwV6.js","assets/dom-DHM9iYER.js","assets/dom-DSTo3mf4.css","assets/index-bt9rcxpi.js","assets/spark-BBZ5oCZa.css","assets/spark-HolXP6wj.js","assets/stage-9rZu4UUs.js","assets/stems.worker-eDwkH2c7.js","capture-worklet.js","credits.txt","hand.glb","icon-180.png","icon-192.png","icon-512.png","icon.svg","./","manifest.webmanifest","spark.html"];
+const CACHE = "elgui-" + "7df665cae55d";
+const FILES = ["assets/archivo-latin-ext-standard-normal-7khWdh9v.woff2","assets/archivo-latin-standard-normal-DY7AcnAa.woff2","assets/archivo-vietnamese-standard-normal-rJmnGBSt.woff2","assets/chord-finder.worker-eEZ6w4_6.js","assets/chord-fit.worker-BhRMVwV6.js","assets/dom-BozTDiRl.js","assets/dom-DSTo3mf4.css","assets/index-B1V8vg4y.js","assets/spark-BHSe-pxF.css","assets/spark-CXdmDmqi.js","assets/stage-BzDrE2Zp.js","assets/stems.worker-eDwkH2c7.js","capture-worklet.js","credits.txt","hand.glb","icon-180.png","icon-192.png","icon-512.png","icon.svg","./","manifest.webmanifest","spark.html"];
 
 self.addEventListener("install", (e) => {
   e.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(FILES.map((f) => new Request(f, { cache: "reload" })))).then(() => self.skipWaiting()));
